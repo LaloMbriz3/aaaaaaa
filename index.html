@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sitio Web de Ejemplo IA</title>
+  <link rel="stylesheet" href="style.css" />
+  <script type="text/javascript">
+    window._mfq = window._mfq || [];
+    (function() {
+      var mf = document.createElement("script");
+      mf.type = "text/javascript";
+      mf.defer = true;
+      mf.src = "https://cdn.mouseflow.com/projects/a0d15233-d178-475e-a9cc-d5978c2b6263.js";
+      document.getElementsByTagName("head")[0].appendChild(mf);
+    })();
+  </script>
+</head>
+<body>
+  <header>
+    <h1>Sitio Web de Ejemplo</h1>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#galeria">Galería</a>
+      <a href="#blog">Blog</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+  <main>
+    <section id="inicio">
+      <h2>Bienvenido</h2>
+      <p>Este es un sitio web de ejemplo para pruebas de experiencia de usuario con Mouseflow.</p>
+      <button onclick="alert('Gracias por hacer clic')">¡Haz clic aquí!</button>
+    </section>
+    <section id="servicios">
+      <h2>Servicios</h2>
+      <ul>
+        <li>Diseño web moderno</li>
+        <li>Optimización UX</li>
+        <li>Consultoría digital</li>
+      </ul>
+      <button onclick="window.scrollTo(0, document.body.scrollHeight)">Ir al final de la página</button>
+    </section>
+    <section id="galeria">
+      <h2>Galería</h2>
+      <div style="height: 500px; background: #ddd;">Área simulada para contenido visual</div>
+    </section>
+    <section id="blog">
+      <h2>Últimas publicaciones</h2>
+      <p><strong>¿Por qué es importante la experiencia de usuario?</strong></p>
+    </section>
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <form onsubmit="alert('Formulario enviado'); return false;">
+        <label for="nombre">Nombre:</label><br>
+        <input type="text" id="nombre" name="nombre" required><br><br>
+        <label for="email">Correo:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+        <label for="mensaje">Mensaje:</label><br>
+        <textarea id="mensaje" name="mensaje" rows="4" required></textarea><br><br>
+        <button type="submit">Enviar mensaje</button>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2025 Sitio de Ejemplo generado por IA</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

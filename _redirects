@@ -1,0 +1,2 @@
+/*    /index.html   200
+  Content-Security-Policy: default-src * data: blob: 'unsafe-inline' 'unsafe-eval'
